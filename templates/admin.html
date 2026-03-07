@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Admina</title>
+    <style>
+        body { font-family: sans-serif; background: #e2e8f0; color: #0f172a; padding: 20px; max-width: 800px; margin: auto; }
+        .box { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        input { padding: 10px; width: 90%; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 5px; }
+        button { padding: 10px 20px; background: #2563eb; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        .match { border-left: 4px solid #3b82f6; padding-left: 15px; margin-bottom: 15px; }
+        a { text-decoration: none; background: #22c55e; color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.9em; margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <h1>⚙️ Panel Zarzadzania</h1>
+    
+    <div class="box">
+        <h3>Dodaj Zaklad</h3>
+        <form action="/dodaj_mecz" method="post">
+            <b>Tytul:</b><br>
+            <input type="text" name="tytul" placeholder="Np. Kto wygra turniej? Kto dluzej wytrzyma?" required><br>
+            
+            <b>Opcje i Kursy (format -> Nazwa:Kurs, Nazwa:Kurs):</b><br>
+            <input type="text" name="opcje" placeholder="Polska:2.5, Niemcy:1.8, Remis:3.0" required><br>
+            <small style="color: #64748b;">Uwaga: Nie wstawiaj spacji przed dwukropkiem. Oddzielaj opcje przecinkiem.</small><br><br>
+            
+            <button type="submit">DODAJ DO GRY</button>
+        </form>
+    </div>
+
+    <div class="box">
+        <h3>Aktywne Zaklady (Rozstrzygnij)</h3>
+        {% for ev in wydarzenia %}
+            <div class="match">
+                <h4>{{ ev.tytul }}</h4>
+                {% if not ev.zakonczone %}
+                    {% for nazwa in ev.opcje.keys() %}
+                        <a href="/wynik/{{ ev.id }}/{{ nazwa }}">Wygrana: {{ nazwa }}</a>
+                    {% endfor %}
+                {% else %}
+                    <span style="color: #64748b;">(Zakonczone - wygrywa: {{ ev.wygrany }})</span>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

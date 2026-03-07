@@ -1,0 +1,403 @@
+{
+    "wydarzenia": [
+        {
+            "id": 0,
+            "tytul": "A.Littler vs Dart Vaver",
+            "opcje": {
+                "A.Littler": 1.5,
+                "Dart Vaver": 2.57
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 1,
+            "tytul": "A.Littler vs Captain 26",
+            "opcje": {
+                "A.Littler": 2.28,
+                "Captain 26": 1.96
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 2,
+            "tytul": "A.Littler vs Zdechły Lotka",
+            "opcje": {
+                "A.Littler": 1.83,
+                "Zdechły Lotka": 2.06
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 3,
+            "tytul": "A.Littler vs The Polish Falcon",
+            "opcje": {
+                "A.Littler": 1.85,
+                "The Polish Falcon": 2.08
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 4,
+            "tytul": "A.Littler vs Czarna Lotka",
+            "opcje": {
+                "A.Littler": 1.87,
+                "Czarna Lotka": 2.16
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 5,
+            "tytul": "A.Littler vs Gigi Double Trouble",
+            "opcje": {
+                "A.Littler": 1.95,
+                "Gigi Double Trouble": 1.68
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 6,
+            "tytul": "A.Littler vs The Blind GM",
+            "opcje": {
+                "A.Littler": 1.49,
+                "The Blind GM": 2.46
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 7,
+            "tytul": "A.Littler vs Triple Miss",
+            "opcje": {
+                "A.Littler": 1.48,
+                "Triple Miss": 2.45
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 8,
+            "tytul": "Dart Vaver vs Captain 26",
+            "opcje": {
+                "Dart Vaver": 2.52,
+                "Captain 26": 1.44
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 9,
+            "tytul": "Dart Vaver vs Zdechły Lotka",
+            "opcje": {
+                "Dart Vaver": 2.54,
+                "Zdechły Lotka": 1.52
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 10,
+            "tytul": "Dart Vaver vs The Polish Falcon",
+            "opcje": {
+                "Dart Vaver": 2.2,
+                "The Polish Falcon": 1.52
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 11,
+            "tytul": "Dart Vaver vs Czarna Lotka",
+            "opcje": {
+                "Dart Vaver": 2.49,
+                "Czarna Lotka": 1.59
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 12,
+            "tytul": "Dart Vaver vs Gigi Double Trouble",
+            "opcje": {
+                "Dart Vaver": 2.49,
+                "Gigi Double Trouble": 1.28
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 13,
+            "tytul": "Dart Vaver vs The Blind GM",
+            "opcje": {
+                "Dart Vaver": 1.88,
+                "The Blind GM": 1.91
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 14,
+            "tytul": "Dart Vaver vs Triple Miss",
+            "opcje": {
+                "Dart Vaver": 1.84,
+                "Triple Miss": 1.88
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 15,
+            "tytul": "Captain 26 vs Zdechły Lotka",
+            "opcje": {
+                "Captain 26": 1.92,
+                "Zdechły Lotka": 2.07
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 16,
+            "tytul": "Captain 26 vs The Polish Falcon",
+            "opcje": {
+                "Captain 26": 1.53,
+                "The Polish Falcon": 2.22
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 17,
+            "tytul": "Captain 26 vs Czarna Lotka",
+            "opcje": {
+                "Captain 26": 1.77,
+                "Czarna Lotka": 2.5
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 18,
+            "tytul": "Captain 26 vs Gigi Double Trouble",
+            "opcje": {
+                "Captain 26": 1.89,
+                "Gigi Double Trouble": 1.94
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 19,
+            "tytul": "Captain 26 vs The Blind GM",
+            "opcje": {
+                "Captain 26": 1.24,
+                "The Blind GM": 2.78
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 20,
+            "tytul": "Captain 26 vs Triple Miss",
+            "opcje": {
+                "Captain 26": 1.45,
+                "Triple Miss": 2.7
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 21,
+            "tytul": "Zdechły Lotka vs The Polish Falcon",
+            "opcje": {
+                "Zdechły Lotka": 1.76,
+                "The Polish Falcon": 2.22
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 22,
+            "tytul": "Zdechły Lotka vs Czarna Lotka",
+            "opcje": {
+                "Zdechły Lotka": 1.77,
+                "Czarna Lotka": 2.08
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 23,
+            "tytul": "Zdechły Lotka vs Gigi Double Trouble",
+            "opcje": {
+                "Zdechły Lotka": 2.12,
+                "Gigi Double Trouble": 1.77
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 24,
+            "tytul": "Zdechły Lotka vs The Blind GM",
+            "opcje": {
+                "Zdechły Lotka": 1.43,
+                "The Blind GM": 2.49
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 25,
+            "tytul": "Zdechły Lotka vs Triple Miss",
+            "opcje": {
+                "Zdechły Lotka": 1.45,
+                "Triple Miss": 2.62
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 26,
+            "tytul": "The Polish Falcon vs Czarna Lotka",
+            "opcje": {
+                "The Polish Falcon": 2.1,
+                "Czarna Lotka": 2.02
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 27,
+            "tytul": "The Polish Falcon vs Gigi Double Trouble",
+            "opcje": {
+                "The Polish Falcon": 2.5,
+                "Gigi Double Trouble": 1.8
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 28,
+            "tytul": "The Polish Falcon vs The Blind GM",
+            "opcje": {
+                "The Polish Falcon": 1.85,
+                "The Blind GM": 2.15
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 29,
+            "tytul": "The Polish Falcon vs Triple Miss",
+            "opcje": {
+                "The Polish Falcon": 1.59,
+                "Triple Miss": 2.46
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 30,
+            "tytul": "Czarna Lotka vs Gigi Double Trouble",
+            "opcje": {
+                "Czarna Lotka": 2.14,
+                "Gigi Double Trouble": 1.82
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 31,
+            "tytul": "Czarna Lotka vs The Blind GM",
+            "opcje": {
+                "Czarna Lotka": 1.71,
+                "The Blind GM": 2.19
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 32,
+            "tytul": "Czarna Lotka vs Triple Miss",
+            "opcje": {
+                "Czarna Lotka": 1.51,
+                "Triple Miss": 2.4
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 33,
+            "tytul": "Gigi Double Trouble vs The Blind GM",
+            "opcje": {
+                "Gigi Double Trouble": 1.52,
+                "The Blind GM": 2.55
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 34,
+            "tytul": "Gigi Double Trouble vs Triple Miss",
+            "opcje": {
+                "Gigi Double Trouble": 1.48,
+                "Triple Miss": 2.62
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        },
+        {
+            "id": 35,
+            "tytul": "The Blind GM vs Triple Miss",
+            "opcje": {
+                "The Blind GM": 1.86,
+                "Triple Miss": 1.84
+            },
+            "zakonczone": false,
+            "wygrany": null,
+            "zaklady": []
+        }
+    ],
+    "portfele": {
+        "192.168.1.24": 1000
+    }
+}
