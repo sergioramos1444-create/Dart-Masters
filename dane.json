@@ -4,400 +4,823 @@
             "id": 0,
             "tytul": "A.Littler vs Dart Vaver",
             "opcje": {
-                "A.Littler": 1.5,
-                "Dart Vaver": 2.57
+                "A.Littler": 1.39,
+                "Dart Vaver": 2.38
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 1,
             "tytul": "A.Littler vs Captain 26",
             "opcje": {
-                "A.Littler": 2.28,
-                "Captain 26": 1.96
+                "A.Littler": 2.34,
+                "Captain 26": 1.97
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 2,
             "tytul": "A.Littler vs Zdechły Lotka",
             "opcje": {
-                "A.Littler": 1.83,
-                "Zdechły Lotka": 2.06
+                "A.Littler": 2.17,
+                "Zdechły Lotka": 1.98
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "A.Littler",
+            "timestamp": 1740000000,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "A.Littler",
+                    "stawka": 50,
+                    "kurs": 2.17
+                },
+                {
+                    "ip": "192.168.1.9",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 150,
+                    "kurs": 1.98
+                },
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "A.Littler",
+                    "stawka": 50,
+                    "kurs": 2.17
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "A.Littler",
+                    "stawka": 10,
+                    "kurs": 2.17
+                },
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 50,
+                    "kurs": 1.98
+                },
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "A.Littler",
+                    "stawka": 500,
+                    "kurs": 2.17
+                }
+            ],
+            "aktywne": true
         },
         {
             "id": 3,
             "tytul": "A.Littler vs The Polish Falcon",
             "opcje": {
-                "A.Littler": 1.85,
-                "The Polish Falcon": 2.08
+                "A.Littler": 1.87,
+                "The Polish Falcon": 2.01
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "A.Littler",
+            "zaklady": [
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "A.Littler",
+                    "stawka": 50,
+                    "kurs": 1.87
+                },
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "A.Littler",
+                    "stawka": 300,
+                    "kurs": 1.87
+                },
+                {
+                    "ip": "192.168.1.11",
+                    "wybor": "A.Littler",
+                    "stawka": 400,
+                    "kurs": 1.87
+                },
+                {
+                    "ip": "192.168.1.9",
+                    "wybor": "A.Littler",
+                    "stawka": 500,
+                    "kurs": 1.87
+                }
+            ],
+            "aktywne": false,
+            "timestamp": 1772919870
         },
         {
             "id": 4,
             "tytul": "A.Littler vs Czarna Lotka",
             "opcje": {
-                "A.Littler": 1.87,
+                "A.Littler": 1.66,
                 "Czarna Lotka": 2.16
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 5,
             "tytul": "A.Littler vs Gigi Double Trouble",
             "opcje": {
-                "A.Littler": 1.95,
-                "Gigi Double Trouble": 1.68
+                "A.Littler": 2.1,
+                "Gigi Double Trouble": 2.04
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 6,
             "tytul": "A.Littler vs The Blind GM",
             "opcje": {
-                "A.Littler": 1.49,
-                "The Blind GM": 2.46
+                "A.Littler": 1.46,
+                "The Blind GM": 2.48
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 7,
             "tytul": "A.Littler vs Triple Miss",
             "opcje": {
-                "A.Littler": 1.48,
-                "Triple Miss": 2.45
+                "A.Littler": 1.43,
+                "Triple Miss": 2.55
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "A.Littler",
+            "timestamp": 1740000100,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "A.Littler",
+                    "stawka": 500,
+                    "kurs": 1.43
+                }
+            ],
+            "aktywne": false
         },
         {
             "id": 8,
             "tytul": "Dart Vaver vs Captain 26",
             "opcje": {
-                "Dart Vaver": 2.52,
-                "Captain 26": 1.44
+                "Dart Vaver": 2.57,
+                "Captain 26": 1.52
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Captain 26",
+            "zaklady": [
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "Captain 26",
+                    "stawka": 200,
+                    "kurs": 1.52
+                },
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "Captain 26",
+                    "stawka": 1200,
+                    "kurs": 1.52
+                },
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "Captain 26",
+                    "stawka": 50,
+                    "kurs": 1.52
+                },
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "Captain 26",
+                    "stawka": 1048,
+                    "kurs": 1.52
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Captain 26",
+                    "stawka": 10,
+                    "kurs": 1.52
+                }
+            ],
+            "aktywne": false,
+            "timestamp": 1772916038
         },
         {
             "id": 9,
             "tytul": "Dart Vaver vs Zdechły Lotka",
             "opcje": {
-                "Dart Vaver": 2.54,
-                "Zdechły Lotka": 1.52
+                "Dart Vaver": 2.69,
+                "Zdechły Lotka": 1.57
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Zdechły Lotka",
+            "zaklady": [
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 2563,
+                    "kurs": 1.57
+                },
+                {
+                    "ip": "192.168.1.9",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 909,
+                    "kurs": 1.57
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 5,
+                    "kurs": 1.57
+                },
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 150,
+                    "kurs": 1.57
+                },
+                {
+                    "ip": "192.168.1.12",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 2400,
+                    "kurs": 1.57
+                }
+            ],
+            "aktywne": false,
+            "timestamp": 1772919812
         },
         {
             "id": 10,
             "tytul": "Dart Vaver vs The Polish Falcon",
             "opcje": {
-                "Dart Vaver": 2.2,
-                "The Polish Falcon": 1.52
+                "Dart Vaver": 2.36,
+                "The Polish Falcon": 1.63
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "The Polish Falcon",
+            "zaklady": [],
+            "aktywne": false,
+            "timestamp": 1772923827
         },
         {
             "id": 11,
             "tytul": "Dart Vaver vs Czarna Lotka",
             "opcje": {
-                "Dart Vaver": 2.49,
-                "Czarna Lotka": 1.59
+                "Dart Vaver": 2.23,
+                "Czarna Lotka": 1.47
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 12,
             "tytul": "Dart Vaver vs Gigi Double Trouble",
             "opcje": {
-                "Dart Vaver": 2.49,
-                "Gigi Double Trouble": 1.28
+                "Dart Vaver": 2.58,
+                "Gigi Double Trouble": 1.59
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 13,
             "tytul": "Dart Vaver vs The Blind GM",
             "opcje": {
-                "Dart Vaver": 1.88,
-                "The Blind GM": 1.91
+                "Dart Vaver": 1.81,
+                "The Blind GM": 2.12
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Dart Vaver",
+            "timestamp": 1740000200,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.11",
+                    "wybor": "The Blind GM",
+                    "stawka": 100,
+                    "kurs": 2.12
+                },
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "Dart Vaver",
+                    "stawka": 50,
+                    "kurs": 1.81
+                },
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "Dart Vaver",
+                    "stawka": 50,
+                    "kurs": 1.81
+                }
+            ],
+            "aktywne": true
         },
         {
             "id": 14,
             "tytul": "Dart Vaver vs Triple Miss",
             "opcje": {
-                "Dart Vaver": 1.84,
-                "Triple Miss": 1.88
+                "Dart Vaver": 1.91,
+                "Triple Miss": 1.84
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 15,
             "tytul": "Captain 26 vs Zdechły Lotka",
             "opcje": {
-                "Captain 26": 1.92,
-                "Zdechły Lotka": 2.07
+                "Captain 26": 1.99,
+                "Zdechły Lotka": 2.32
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 16,
             "tytul": "Captain 26 vs The Polish Falcon",
             "opcje": {
-                "Captain 26": 1.53,
-                "The Polish Falcon": 2.22
+                "Captain 26": 1.48,
+                "The Polish Falcon": 2.24
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Captain 26",
+            "timestamp": 1740000300,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "Captain 26",
+                    "stawka": 500,
+                    "kurs": 1.48
+                },
+                {
+                    "ip": "192.168.1.12",
+                    "wybor": "Captain 26",
+                    "stawka": 50,
+                    "kurs": 1.48
+                }
+            ],
+            "aktywne": false
         },
         {
             "id": 17,
             "tytul": "Captain 26 vs Czarna Lotka",
             "opcje": {
-                "Captain 26": 1.77,
-                "Czarna Lotka": 2.5
+                "Captain 26": 1.8,
+                "Czarna Lotka": 2.28
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 18,
             "tytul": "Captain 26 vs Gigi Double Trouble",
             "opcje": {
-                "Captain 26": 1.89,
-                "Gigi Double Trouble": 1.94
+                "Captain 26": 2.01,
+                "Gigi Double Trouble": 2.17
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 19,
             "tytul": "Captain 26 vs The Blind GM",
             "opcje": {
-                "Captain 26": 1.24,
-                "The Blind GM": 2.78
+                "Captain 26": 1.28,
+                "The Blind GM": 2.77
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 20,
             "tytul": "Captain 26 vs Triple Miss",
             "opcje": {
-                "Captain 26": 1.45,
-                "Triple Miss": 2.7
+                "Captain 26": 1.25,
+                "Triple Miss": 2.55
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": true
         },
         {
             "id": 21,
             "tytul": "Zdechły Lotka vs The Polish Falcon",
             "opcje": {
-                "Zdechły Lotka": 1.76,
-                "The Polish Falcon": 2.22
+                "Zdechły Lotka": 1.65,
+                "The Polish Falcon": 2.31
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 22,
             "tytul": "Zdechły Lotka vs Czarna Lotka",
             "opcje": {
-                "Zdechły Lotka": 1.77,
-                "Czarna Lotka": 2.08
+                "Zdechły Lotka": 2.0,
+                "Czarna Lotka": 2.24
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 23,
             "tytul": "Zdechły Lotka vs Gigi Double Trouble",
             "opcje": {
-                "Zdechły Lotka": 2.12,
-                "Gigi Double Trouble": 1.77
+                "Zdechły Lotka": 2.04,
+                "Gigi Double Trouble": 2.03
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Zdechły Lotka",
+            "timestamp": 1740000400,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.12",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 1000,
+                    "kurs": 2.03
+                }
+            ],
+            "aktywne": false
         },
         {
             "id": 24,
             "tytul": "Zdechły Lotka vs The Blind GM",
             "opcje": {
-                "Zdechły Lotka": 1.43,
-                "The Blind GM": 2.49
+                "Zdechły Lotka": 1.54,
+                "The Blind GM": 2.61
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 25,
             "tytul": "Zdechły Lotka vs Triple Miss",
             "opcje": {
-                "Zdechły Lotka": 1.45,
-                "Triple Miss": 2.62
+                "Zdechły Lotka": 1.55,
+                "Triple Miss": 2.68
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 26,
             "tytul": "The Polish Falcon vs Czarna Lotka",
             "opcje": {
-                "The Polish Falcon": 2.1,
-                "Czarna Lotka": 2.02
+                "The Polish Falcon": 1.87,
+                "Czarna Lotka": 1.92
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Czarna Lotka",
+            "zaklady": [
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Czarna Lotka",
+                    "stawka": 10,
+                    "kurs": 1.92
+                },
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "The Polish Falcon",
+                    "stawka": 292,
+                    "kurs": 1.87
+                }
+            ],
+            "aktywne": false,
+            "timestamp": 1772916852
         },
         {
             "id": 27,
             "tytul": "The Polish Falcon vs Gigi Double Trouble",
             "opcje": {
-                "The Polish Falcon": 2.5,
-                "Gigi Double Trouble": 1.8
+                "The Polish Falcon": 2.27,
+                "Gigi Double Trouble": 1.62
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 28,
             "tytul": "The Polish Falcon vs The Blind GM",
             "opcje": {
-                "The Polish Falcon": 1.85,
-                "The Blind GM": 2.15
+                "The Polish Falcon": 1.6,
+                "The Blind GM": 2.43
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 29,
             "tytul": "The Polish Falcon vs Triple Miss",
             "opcje": {
-                "The Polish Falcon": 1.59,
-                "Triple Miss": 2.46
+                "The Polish Falcon": 1.72,
+                "Triple Miss": 2.26
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "The Polish Falcon",
+            "timestamp": 1740000500,
+            "zaklady": [],
+            "aktywne": true
         },
         {
             "id": 30,
             "tytul": "Czarna Lotka vs Gigi Double Trouble",
             "opcje": {
-                "Czarna Lotka": 2.14,
-                "Gigi Double Trouble": 1.82
+                "Czarna Lotka": 2.38,
+                "Gigi Double Trouble": 1.53
             },
-            "zakonczone": false,
-            "wygrany": null,
-            "zaklady": []
+            "zakonczone": true,
+            "wygrany": "Czarna Lotka",
+            "timestamp": 1740000600,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 100,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 10,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 50,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 50,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.19",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 50,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.9",
+                    "wybor": "Czarna Lotka",
+                    "stawka": 50,
+                    "kurs": 2.38
+                },
+                {
+                    "ip": "192.168.1.32",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 100,
+                    "kurs": 1.53
+                },
+                {
+                    "ip": "192.168.1.11",
+                    "wybor": "Gigi Double Trouble",
+                    "stawka": 120,
+                    "kurs": 1.53
+                }
+            ],
+            "aktywne": true
         },
         {
             "id": 31,
             "tytul": "Czarna Lotka vs The Blind GM",
             "opcje": {
-                "Czarna Lotka": 1.71,
-                "The Blind GM": 2.19
+                "Czarna Lotka": 1.54,
+                "The Blind GM": 2.51
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 32,
             "tytul": "Czarna Lotka vs Triple Miss",
             "opcje": {
-                "Czarna Lotka": 1.51,
-                "Triple Miss": 2.4
+                "Czarna Lotka": 1.77,
+                "Triple Miss": 2.21
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 33,
             "tytul": "Gigi Double Trouble vs The Blind GM",
             "opcje": {
                 "Gigi Double Trouble": 1.52,
-                "The Blind GM": 2.55
+                "The Blind GM": 2.73
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 34,
             "tytul": "Gigi Double Trouble vs Triple Miss",
             "opcje": {
-                "Gigi Double Trouble": 1.48,
-                "Triple Miss": 2.62
+                "Gigi Double Trouble": 1.51,
+                "Triple Miss": 2.61
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         },
         {
             "id": 35,
             "tytul": "The Blind GM vs Triple Miss",
             "opcje": {
-                "The Blind GM": 1.86,
-                "Triple Miss": 1.84
+                "The Blind GM": 2.02,
+                "Triple Miss": 2.1
+            },
+            "zakonczone": true,
+            "wygrany": "Triple Miss",
+            "zaklady": [
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "The Blind GM",
+                    "stawka": 100,
+                    "kurs": 2.02
+                },
+                {
+                    "ip": "192.168.1.9",
+                    "wybor": "Triple Miss",
+                    "stawka": 900,
+                    "kurs": 2.1
+                }
+            ],
+            "aktywne": true,
+            "timestamp": 1772918035
+        },
+        {
+            "id": 36,
+            "tytul": "Kto się bardziej upije?",
+            "opcje": {
+                "Triple Miss": 2.1,
+                "A Littler": 1.9
             },
             "zakonczone": false,
             "wygrany": null,
-            "zaklady": []
+            "zaklady": [],
+            "aktywne": false
         }
     ],
     "portfele": {
-        "192.168.1.24": 1000
+        "192.168.1.24": 1000,
+        "127.0.0.1": 1000,
+        "192.168.1.12": 25368,
+        "192.168.1.31": 1300,
+        "192.168.1.9": 2862,
+        "192.168.1.19": 910,
+        "192.168.1.32": 4024,
+        "192.168.1.11": 1128,
+        "192.168.1.5": 21372137213721372137213721372137213721372137213721369137,
+        "192.168.1.33": 1072
+    },
+    "aktualny_mecz": {
+        "id": 20,
+        "tytul": "Captain 26 vs Triple Miss",
+        "opcje": {
+            "Captain 26": 1.25,
+            "Triple Miss": 2.55
+        },
+        "zakonczone": false,
+        "wygrany": null,
+        "zaklady": [],
+        "aktywne": true
+    },
+    "zaklady_specjalne": {
+        "nejvyzszy_checkout_osoba": {
+            "tytul": "Osoba z najwyższym checkoutem",
+            "opis": "Wytypuj, która osoba zrobi najwyższy checkout",
+            "typ": "person_choice",
+            "opcje": [
+                "A.Littler",
+                "Dart Vaver",
+                "Captain 26",
+                "Zdechły Lotka",
+                "The Polish Falcon",
+                "Czarna Lotka",
+                "Gigi Double Trouble",
+                "The Blind GM",
+                "Triple Miss"
+            ],
+            "zaklady": [
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "Czarna Lotka",
+                    "stawka": 50,
+                    "timestamp": null
+                },
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 1000,
+                    "timestamp": null
+                }
+            ],
+            "wygrany": null,
+            "zakonczone": false,
+            "aktywne": true
+        },
+        "nejvyzszy_checkout_liczba": {
+            "tytul": "Wysokość najwyższego checkoutu",
+            "opis": "Wytypuj liczbę najbliżej faktycznego najwyższego checkoutu",
+            "typ": "number_guess",
+            "zakonczone": false,
+            "aktywne": true,
+            "zaklady": [
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "120",
+                    "stawka": 50,
+                    "timestamp": null
+                },
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "140",
+                    "stawka": 1000,
+                    "timestamp": null
+                }
+            ],
+            "wygrany": null,
+            "wartosc": null
+        },
+        "zwyciezca_turnieju": {
+            "tytul": "Zwycięzca turnieju",
+            "opis": "Wytypuj, który zawodnik wygra turniej",
+            "typ": "person_choice",
+            "opcje": [
+                "A.Littler",
+                "Dart Vaver",
+                "Captain 26",
+                "Zdechły Lotka",
+                "The Polish Falcon",
+                "Czarna Lotka",
+                "Gigi Double Trouble",
+                "The Blind GM",
+                "Triple Miss"
+            ],
+            "zaklady": [
+                {
+                    "ip": "192.168.1.31",
+                    "wybor": "Zdechły Lotka",
+                    "stawka": 50,
+                    "timestamp": null
+                },
+                {
+                    "ip": "192.168.1.33",
+                    "wybor": "A.Littler",
+                    "stawka": 50,
+                    "timestamp": null
+                },
+                {
+                    "ip": "192.168.1.5",
+                    "wybor": "Czarna Lotka",
+                    "stawka": 1000,
+                    "timestamp": null
+                }
+            ],
+            "zakonczone": false,
+            "aktywne": true
+        }
     }
 }

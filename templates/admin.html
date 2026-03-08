@@ -10,6 +10,12 @@
         button { padding: 10px 20px; background: #2563eb; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
         .match { border-left: 4px solid #3b82f6; padding-left: 15px; margin-bottom: 15px; }
         a { text-decoration: none; background: #22c55e; color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.9em; margin-right: 5px; }
+        .active-badge { background: #22c55e; color: white; padding: 3px 8px; border-radius: 3px; font-size: 0.85em; font-weight: bold; }
+        .inactive-badge { background: #ef4444; color: white; padding: 3px 8px; border-radius: 3px; font-size: 0.85em; font-weight: bold; }
+        .toggle-btn { padding: 5px 10px; font-size: 0.9em; cursor: pointer; border: none; border-radius: 5px; font-weight: bold; }
+        .toggle-on { background: #22c55e; color: white; }
+        .toggle-off { background: #ef4444; color: white; }
+        .disabled-btn { background: #cbd5e1; color: #64748b; cursor: not-allowed; }
     </style>
 </head>
 <body>
@@ -29,6 +35,7 @@
         </form>
     </div>
 
+
     <div class="box">
         <h3>Aktywne Zaklady (Rozstrzygnij)</h3>
         {% for ev in wydarzenia %}
@@ -40,6 +47,48 @@
                     {% endfor %}
                 {% else %}
                     <span style="color: #64748b;">(Zakonczone - wygrywa: {{ ev.wygrany }})</span>
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+
+    <div class="box">
+        <h3>Zakłady Specjalne (Rozstrzygnij)</h3>
+        {% for bet_type, bet_data in zaklady_specjalne.items() %}
+            <div class="match">
+                <h4>{{ bet_data.tytul }}</h4>
+                {% if not bet_data.zakonczone %}
+                    {% if bet_data.typ == 'person_choice' %}
+                        {% for opcja in bet_data.opcje %}
+                            <a href="/wynik_special/{{ bet_type }}/{{ opcja }}">{{ opcja }}</a>
+                        {% endfor %}
+                    {% elif bet_data.typ == 'number_guess' %}
+                        <form action="/wynik_special/{{ bet_type }}/{{ 'wartosc' }}" method="post" style="display: inline;">
+                            <input type="number" name="wartosc" placeholder="Wpisz liczbę" required style="width: 150px; padding: 8px; margin-right: 10px;">
+                            <button type="submit" style="background: #22c55e; padding: 8px 15px;">Ustaw Liczbę</button>
+                        </form>
+                    {% endif %}
+                {% else %}
+                    {% if bet_data.typ == 'person_choice' %}
+                        <span style="color: #64748b;">(Zakonczone - wygrywa: {{ bet_data.wygrany }})</span>
+                    {% elif bet_data.typ == 'number_guess' %}
+                        <span style="color: #64748b;">(Zakonczone - liczba: {{ bet_data.wartosc }})</span>
+                    {% endif %}
+                {% endif %}
+            </div>
+        {% endfor %}
+    </div>
+
+    <div class="box">
+        <h3>Ustaw Aktualny Mecz</h3>
+        {% for ev in wydarzenia %}
+            <div class="match">
+                <h4>{{ ev.tytul }}</h4>
+                <form action="/ustaw_aktualny/{{ ev.id }}" method="post" style="display: inline;">
+                    <button type="submit" style="background: #f59e0b;">Ustaw jako aktualny</button>
+                </form>
+                {% if aktualny_mecz and aktualny_mecz.id == ev.id %}
+                    <span style="color: #22c55e; font-weight: bold;">(Aktualny)</span>
                 {% endif %}
             </div>
         {% endfor %}

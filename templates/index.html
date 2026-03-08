@@ -14,6 +14,16 @@
         button:hover { background: #fbbf24; color: #000; }
         .bet-input { background: #0f172a; border: 2px solid #475569; color: white; padding: 10px; border-radius: 8px; width: 100px; font-size: 1.1em; font-weight: bold; margin-bottom: 10px; }
         .result { color: #22c55e; font-weight: bold; font-size: 1.2em; padding-top: 10px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 10px; border: 1px solid #334155; }
+        th { background: #1e293b; color: #f8fafc; }
+        tr:nth-child(even) { background: #0f172a; }
+        .disabled-button {
+            background: #475569 !important;
+            color: #9ca3af !important;
+            cursor: not-allowed !important;
+            pointer-events: none !important;
+        }
     </style>
 </head>
 <body>
@@ -22,28 +32,190 @@
         <div class="wallet">{{ portfel }} ??</div>
     </div>
 
-    {% if wydarzenia %}
-        {% for ev in wydarzenia %}
+    {% if aktualny_mecz %}
+    <div class="event-card">
+        <span class="event-title">Aktualny Mecz: {{ aktualny_mecz.tytul }}</span>
+        <form action="/bet" method="post">
+            <input type="hidden" name="ev_id" value="{{ aktualny_mecz.id }}">
+            <label>Stawka: </label>
+            <input type="number" name="kwota" value="50" min="1" max="{{ portfel }}" class="bet-input"><br>
+
+            <div class="btn-group">
+            {% set user_bet = aktualny_mecz.zaklady|selectattr('ip', 'equalto', request.remote_addr)|list %}
+            {% for nazwa, kurs in aktualny_mecz.opcje.items() %}
+                <button name="kandydat" value="{{ nazwa }}"
+                        {% if user_bet and user_bet[0].kandydat == nazwa %}style="background: #fbbf24; color: #000; pointer-events: none;"{% elif user_bet %}disabled aria-disabled="true" class="disabled-button"{% endif %}>
+                    {{ nazwa }}<br><span style="color:#fbbf24;">{{ kurs }}</span>
+                </button>
+            {% endfor %}
+            </div>
+        </form>
+    </div>
+    {% endif %}
+
+    <!-- Zakłady Specjalne -->
+    {% if zaklady_specjalne %}
+    <h2 style="color: #fbbf24; margin-top: 30px;">Zakłady Specjalne</h2>
+
+    {% for bet_type, bet_data in zaklady_specjalne.items() %}
+        {% if bet_data.aktywne %}
         <div class="event-card">
-            <span class="event-title">{{ ev.tytul }}</span>
-            
-            {% if not ev.zakonczone %}
-                <form action="/bet" method="post">
-                    <input type="hidden" name="ev_id" value="{{ ev.id }}">
-                    <label>Stawka: </label>
-                    <input type="number" name="kwota" value="50" min="1" max="{{ portfel }}" class="bet-input"><br>
-                    
-                    <div class="btn-group">
-                    {% for nazwa, kurs in ev.opcje.items() %}
-                        <button name="kandydat" value="{{ nazwa }}">{{ nazwa }}<br><span style="color:#fbbf24;">{{ kurs }}</span></button>
-                    {% endfor %}
-                    </div>
-                </form>
+            <span class="event-title">{{ bet_data.tytul }}</span>
+            <p style="color: #cbd5e1; margin: 10px 0;">{{ bet_data.opis }}</p>
+
+            {% if bet_type in user_special_bets %}
+                <div class="result">✓ Już obstawiono: <strong>{{ user_special_bets[bet_type].wybor }}</strong></div>
             {% else %}
-                <div class="result">KONIEC. WYGRYWA: {{ ev.wygrany }}</div>
+                {% if bet_data.typ == 'person_choice' %}
+                <form action="/bet_special" method="post" style="display: flex; gap: 10px; margin-top: 15px; align-items: center; flex-wrap: wrap;">
+                    <input type="hidden" name="bet_type" value="{{ bet_type }}">
+                    <label style="color: #cbd5e1; flex: 0 0 auto;">Stawka:</label>
+                    <input type="number" name="kwota" value="50" min="1" max="{{ portfel }}" class="bet-input" style="width: 100px; margin-bottom: 0;">
+                    <select name="wybor" style="background: #0f172a; border: 2px solid #475569; color: white; padding: 12px; border-radius: 8px; flex: 1; min-width: 200px; font-size: 1em; font-weight: bold;" required>
+                        <option value="">-- Wybierz zawodnika --</option>
+                    {% for opcja in bet_data.opcje %}
+                        <option value="{{ opcja }}">{{ opcja }}</option>
+                    {% endfor %}
+                    </select>
+                    <button type="submit" style="flex: 0 1 auto; min-width: 120px;">Obstaw</button>
+                </form>
+                {% elif bet_data.typ == 'number_guess' %}
+                <form action="/bet_special" method="post" style="display: flex; gap: 10px; margin-top: 15px; align-items: center; flex-wrap: wrap;">
+                    <input type="hidden" name="bet_type" value="{{ bet_type }}">
+                    <label style="color: #cbd5e1; flex: 0 0 auto;">Stawka:</label>
+                    <input type="number" name="kwota" value="50" min="1" max="{{ portfel }}" class="bet-input" style="width: 100px; margin-bottom: 0;">
+                    <input type="number" name="wybor" placeholder="Wpisz liczbę" style="background: #0f172a; border: 2px solid #475569; color: white; padding: 12px; border-radius: 8px; flex: 1; min-width: 200px; font-size: 1em; font-weight: bold;" required>
+                    <button type="submit" style="flex: 0 1 auto; min-width: 120px;">Obstaw</button>
+                </form>
+                {% endif %}
             {% endif %}
         </div>
-        {% endfor %}
+        {% endif %}
+    {% endfor %}
+    {% endif %}
+
+     {% if all_user_bets %}
+        <h2 style="color: #fbbf24;">Twoje Zakłady</h2>
+
+        {% set active_bets = all_user_bets|selectattr('status', 'equalto', None)|list %}
+        {% if active_bets %}
+        <h3 style="color: #cbd5e1; margin-top: 20px;">Trwające Zakłady</h3>
+        <table>
+            <thead>
+                <tr style="background: #1e293b; color: #f8fafc;">
+                    <th style="padding: 10px; border: 1px solid #334155;">Mecz</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Twój zakład</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Stawka</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for bet in active_bets %}
+                <tr style="background: #0f172a; color: #f8fafc;">
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.mecz }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.kandydat }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.stawka }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        {% set completed_bets = all_user_bets|rejectattr('status', 'equalto', None)|list %}
+        {% if completed_bets %}
+        <h3 style="color: #cbd5e1; margin-top: 20px;">Zakończone Zakłady</h3>
+        <table>
+            <thead>
+                <tr style="background: #1e293b; color: #f8fafc;">
+                    <th style="padding: 10px; border: 1px solid #334155;">Mecz</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Twój zakład</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Stawka</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Wynik</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for bet in completed_bets %}
+                <tr style="background: #0f172a; color: #f8fafc;">
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.mecz }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.kandydat }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet.stawka }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155; color: {% if bet.status == 'wygrana' %}#22c55e{% else %}#ef4444{% endif %}; font-weight: bold;">
+                        {% if bet.status == 'wygrana' %}✓ WYGRANA{% else %}✗ PRZEGRANA{% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+    {% endif %}
+
+    {% if user_special_bets %}
+        <h2 style="color: #fbbf24;">Twoje Zakłady Specjalne</h2>
+        <table>
+            <thead>
+                <tr style="background: #1e293b; color: #f8fafc;">
+                    <th style="padding: 10px; border: 1px solid #334155;">Typ zakładu</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Twój zakład</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Stawka</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for bet_type, bet_info in user_special_bets.items() %}
+                    {% set bet_data = zaklady_specjalne[bet_type] %}
+                <tr style="background: #0f172a; color: #f8fafc;">
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet_data.tytul }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet_info.wybor }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">{{ bet_info.stawka }}</td>
+                    <td style="padding: 10px; border: 1px solid #334155;">
+                        {% if bet_info.status == None %}
+                            <span style="color: #fbbf24; font-weight: bold;">⏳ TRWA</span>
+                        {% elif bet_info.status == 'wygrana' %}
+                            <span style="color: #22c55e; font-weight: bold;">✓ WYGRANA</span>
+                        {% else %}
+                            <span style="color: #ef4444; font-weight: bold;">✗ PRZEGRANA</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% endif %}
+
+    {% if zakonczone_wydarzenia %}
+        <h2 style="color: #fbbf24;">Ostatnie Wyniki</h2>
+        <table>
+            <thead>
+                <tr style="background: #1e293b; color: #f8fafc;">
+                    <th style="padding: 10px; border: 1px solid #334155;">Zawodnik 1</th>
+                    <th style="padding: 10px; border: 1px solid #334155;">Zawodnik 2</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for ev in zakonczone_wydarzenia %}
+                    {% set zawodnik1 = ev.opcje.keys()|list|first %}
+                    {% set zawodnik2 = ev.opcje.keys()|list|last %}
+                    {% set loop_index = loop.index0 %}
+                    {% if loop_index % 2 == 0 %}
+                        {# Wyświetl normalnie - zawodnik1 w kolumnie 1, zawodnik2 w kolumnie 2 #}
+                        <tr style="background: #0f172a; color: #f8fafc;">
+                            <td style="padding: 10px; border: 1px solid #334155; color: {% if ev.wygrany == zawodnik1 %}#22c55e{% else %}#ef4444{% endif %};">{{ zawodnik1 }}</td>
+                            <td style="padding: 10px; border: 1px solid #334155; color: {% if ev.wygrany == zawodnik2 %}#22c55e{% else %}#ef4444{% endif %};">{{ zawodnik2 }}</td>
+                        </tr>
+                    {% else %}
+                        {# Wyświetl odwrotnie - zawodnik2 w kolumnie 1, zawodnik1 w kolumnie 2 #}
+                        <tr style="background: #0f172a; color: #f8fafc;">
+                            <td style="padding: 10px; border: 1px solid #334155; color: {% if ev.wygrany == zawodnik2 %}#22c55e{% else %}#ef4444{% endif %};">{{ zawodnik2 }}</td>
+                            <td style="padding: 10px; border: 1px solid #334155; color: {% if ev.wygrany == zawodnik1 %}#22c55e{% else %}#ef4444{% endif %};">{{ zawodnik1 }}</td>
+                        </tr>
+                    {% endif %}
+                {% endfor %}
+            </tbody>
+        </table>
+
+    {% elif wydarzenia %}
+        <h2 style="color: #fbbf24;">Ostatnie Wyniki</h2>
+        <p style="color: #64748b; font-size: 1.1em;">Brak zakończonych meczów</p>
+
     {% else %}
         <p style="color: #64748b; font-size: 1.2em;">Oczekujemy na dodanie zakladow przez admina...</p>
     {% endif %}
